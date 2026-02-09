@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cat Comfort</title>
+<!-- Link to Google Fonts for Pacifico -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&amp;display=swap" rel="stylesheet">
+<style>
+  body {
+    background-color: #FFCF71;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+
+  /* Common fade-up animation */
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* ASCII art styles */
+  .ascii-art {
+    display: inline-block;
+    white-space: pre;
+    line-height: 0.7;
+    font-size: 2em;
+    margin: 20px;
+    color: #7B542F;
+    opacity: 0;
+    animation: fadeUp 2s forwards;
+    animation-delay: 0.5s;
+    text-decoration: none; /* remove underline if any */
+    transition: opacity 0.3s ease; /* smooth transition for hover effect */
+  }
+
+  /* Hover effect to lighten opacity */
+  .ascii-art:hover {
+    opacity: 0.5;
+  }
+
+  /* Main text styles */
+  .main-text {
+    color: #7B542F;
+    font-size: 2em;
+    margin: 20px;
+    font-family: 'Pacifico', cursive;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+    animation-delay: 1s;
+  }
+
+  /* Keyframes for fade in */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+</style>
+
+
+  <a href="https://justnevercry.github.io/lovey/" target="_blank" class="ascii-art"> 
+       へ ♡ ╱|、<br>
+    ૮ - ՛) (` -7<br>
+    &nbsp; /    ⁻|   |、 ⁻〵<br>
+  </a>
+  <div class="main-text">As comforting as a cat.</div>
+
+<script src="./script.js"></script></body></html>

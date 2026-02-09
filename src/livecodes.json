@@ -1,0 +1,32 @@
+{
+  "title": "Untitled Project",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>Cat Comfort</title>\n<!-- Link to Google Fonts for Pacifico -->\n<link href=\"https://fonts.googleapis.com/css2?family=Pacifico&display=swap\" rel=\"stylesheet\" />\n<style>\n  body {\n    background-color: #FFCF71;\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    justify-content: center;\n    min-height: 100vh;\n    margin: 0;\n    font-family: Arial, sans-serif;\n    text-align: center;\n  }\n\n  /* Common fade-up animation */\n  @keyframes fadeUp {\n    from {\n      opacity: 0;\n      transform: translateY(20px);\n    }\n    to {\n      opacity: 1;\n      transform: translateY(0);\n    }\n  }\n\n  /* ASCII art styles */\n  .ascii-art {\n    display: inline-block;\n    white-space: pre;\n    line-height: 0.7;\n    font-size: 2em;\n    margin: 20px;\n    color: #7B542F;\n    opacity: 0;\n    animation: fadeUp 2s forwards;\n    animation-delay: 0.5s;\n    text-decoration: none; /* remove underline if any */\n    transition: opacity 0.3s ease; /* smooth transition for hover effect */\n  }\n\n  /* Hover effect to lighten opacity */\n  .ascii-art:hover {\n    opacity: 0.5;\n  }\n\n  /* Main text styles */\n  .main-text {\n    color: #7B542F;\n    font-size: 2em;\n    margin: 20px;\n    font-family: 'Pacifico', cursive;\n    opacity: 0;\n    animation: fadeIn 2s forwards;\n    animation-delay: 1s;\n  }\n\n  /* Keyframes for fade in */\n  @keyframes fadeIn {\n    from {\n      opacity: 0;\n    }\n    to {\n      opacity: 1;\n    }\n  }\n</style>\n</head>\n<body>\n  <a href=\"https://justnevercry.github.io/lovey/\" target=\"_blank\" class=\"ascii-art\"> \n       へ ♡ ╱|、<br>\n    ૮ - ՛) (` -7<br>\n    &nbsp; /    ⁻|   |、 ⁻〵<br>\n  </a>\n  <div class=\"main-text\">As comforting as a cat.</div>\n</body>\n</html>"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "48"
+}
